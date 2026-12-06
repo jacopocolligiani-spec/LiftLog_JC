@@ -1,0 +1,1280 @@
+{
+  "version": 3,
+  "name": "Scheda Jacopo",
+  "lastEdited": "2026-12-06",
+  "sessions": [
+    {
+      "version": 6,
+      "name": "Allenamento A",
+      "notes": "Riscaldamento core: roll out e pallof press.",
+      "exercises": [
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Roll out",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            },
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            },
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            },
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT30S",
+            "maxRest": "PT30S",
+            "failureRest": "PT30S"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "none",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Pallof press",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT30S",
+            "maxRest": "PT30S",
+            "failureRest": "PT30S"
+          },
+          "supersetWithNext": false,
+          "notes": "per lato: 8 destra + 8 sinistra",
+          "link": "",
+          "resistance": "none",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Spinte panca 30° MPW",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            },
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            },
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            },
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M30S",
+            "maxRest": "PT1M30S",
+            "failureRest": "PT1M30S"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Croci cavo alto",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Chest press",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Alzata laterale",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Pushdown corda",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Pressa 45°",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Leg extension",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Adduttori",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 15,
+                "max": 15
+              }
+            },
+            {
+              "reps": {
+                "min": 15,
+                "max": 15
+              }
+            },
+            {
+              "reps": {
+                "min": 15,
+                "max": 15
+              }
+            },
+            {
+              "reps": {
+                "min": 15,
+                "max": 15
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT40S",
+            "maxRest": "PT40S",
+            "failureRest": "PT40S"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        }
+      ]
+    },
+    {
+      "version": 6,
+      "name": "Allenamento B",
+      "notes": "Riscaldamento core: superman, pallof rotation e crunch combinata.",
+      "exercises": [
+        {
+          "type": "CardioExerciseBlueprint",
+          "name": "Superman",
+          "notes": "3 serie da 20 secondi",
+          "link": "",
+          "sets": [
+            {
+              "target": {
+                "type": "time",
+                "value": "PT20S"
+              },
+              "trackDuration": true,
+              "trackDistance": false,
+              "trackResistance": false,
+              "trackIncline": false,
+              "trackWeight": false,
+              "trackSteps": false
+            },
+            {
+              "target": {
+                "type": "time",
+                "value": "PT20S"
+              },
+              "trackDuration": true,
+              "trackDistance": false,
+              "trackResistance": false,
+              "trackIncline": false,
+              "trackWeight": false,
+              "trackSteps": false
+            },
+            {
+              "target": {
+                "type": "time",
+                "value": "PT20S"
+              },
+              "trackDuration": true,
+              "trackDistance": false,
+              "trackResistance": false,
+              "trackIncline": false,
+              "trackWeight": false,
+              "trackSteps": false
+            }
+          ]
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Pallof rotation",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT30S",
+            "maxRest": "PT30S",
+            "failureRest": "PT30S"
+          },
+          "supersetWithNext": false,
+          "notes": "per lato: 8 destra + 8 sinistra",
+          "link": "",
+          "resistance": "none",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Crunch combinata",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT30S",
+            "maxRest": "PT30S",
+            "failureRest": "PT30S"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "none",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Trazioni",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            },
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            },
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            },
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M30S",
+            "maxRest": "PT1M30S",
+            "failureRest": "PT1M30S"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "bodyweight",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Rematore T-bar",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Low row",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Face pull",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Curl Scott bilanciere curvo",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Stacco trap bar",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "HPX piede parallelo",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Abduttori",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 15,
+                "max": 15
+              }
+            },
+            {
+              "reps": {
+                "min": 15,
+                "max": 15
+              }
+            },
+            {
+              "reps": {
+                "min": 15,
+                "max": 15
+              }
+            },
+            {
+              "reps": {
+                "min": 15,
+                "max": 15
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT40S",
+            "maxRest": "PT40S",
+            "failureRest": "PT40S"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        }
+      ]
+    },
+    {
+      "version": 6,
+      "name": "Allenamento C",
+      "notes": "Riscaldamento core: obliqui su panca, sit up e dead bug.",
+      "exercises": [
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Obliqui su panca",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            },
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            },
+            {
+              "reps": {
+                "min": 6,
+                "max": 6
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT30S",
+            "maxRest": "PT30S",
+            "failureRest": "PT30S"
+          },
+          "supersetWithNext": false,
+          "notes": "per lato: 6 destra + 6 sinistra",
+          "link": "",
+          "resistance": "none",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Sit up",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT30S",
+            "maxRest": "PT30S",
+            "failureRest": "PT30S"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "none",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Dead bug",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT30S",
+            "maxRest": "PT30S",
+            "failureRest": "PT30S"
+          },
+          "supersetWithNext": false,
+          "notes": "per lato: 8 destra + 8 sinistra",
+          "link": "",
+          "resistance": "none",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Squat",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            },
+            {
+              "reps": {
+                "min": 8,
+                "max": 8
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M30S",
+            "maxRest": "PT1M30S",
+            "failureRest": "PT1M30S"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Hip thrust",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Step up",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "per lato: 10 destra + 10 sinistra",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Affondo in camminata",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "per lato: 10 destra + 10 sinistra",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Pectoral fly",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Face pull",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Alzata laterale panca 45°",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            },
+            {
+              "reps": {
+                "min": 12,
+                "max": 12
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT1M",
+            "maxRest": "PT1M",
+            "failureRest": "PT1M"
+          },
+          "supersetWithNext": false,
+          "notes": "per lato: 12 destra + 12 sinistra",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "Hammer curl",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT40S",
+            "maxRest": "PT40S",
+            "failureRest": "PT40S"
+          },
+          "supersetWithNext": true,
+          "notes": "In superserie con il french press.",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        },
+        {
+          "type": "WeightedExerciseBlueprint",
+          "name": "French press panca piana",
+          "plannedSets": [
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            },
+            {
+              "reps": {
+                "min": 10,
+                "max": 10
+              }
+            }
+          ],
+          "restBetweenSets": {
+            "minRest": "PT40S",
+            "maxRest": "PT40S",
+            "failureRest": "PT40S"
+          },
+          "supersetWithNext": false,
+          "notes": "",
+          "link": "",
+          "resistance": "external",
+          "progression": []
+        }
+      ]
+    }
+  ]
+}
